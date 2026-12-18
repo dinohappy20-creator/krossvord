@@ -1,0 +1,10 @@
+{
+  "appId": "ru.dinohappy.krossvord",
+  "appName": "Кроссворд для памяти",
+  "webDir": "www",
+  "backgroundColor": "#12141b",
+  "android": {
+    "backgroundColor": "#12141b",
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}

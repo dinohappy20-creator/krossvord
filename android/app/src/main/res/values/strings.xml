@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Кроссворд для памяти</string>
+    <string name="title_activity_main">Кроссворд для памяти</string>
+    <string name="package_name">ru.dinohappy.krossvord</string>
+    <string name="custom_url_scheme">ru.dinohappy.krossvord</string>
+</resources>
